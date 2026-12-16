@@ -1,0 +1,8 @@
+VI2PC v0.1.0 (yerel derleme - FULL paket, cekirdek: larp)
+Profil: Release
+Mod: V2 tek-tik (kok VI2PC.exe sihribazi + bin\VI2PC.exe cekirdek + TR Yama)
+Kaynak: D:\Torrent\GTA6.Xbox.v1.0.2.1-CYBERLEEK\VI2PC-main
+Derleme: 2026-12-17 00:32:13
+Araclar: cargo 1.98.1 (797e8a9bc 2026-08-05) / rustc 1.98.1 (48a229cea 2026-09-01)
+VI2PC.exe SHA-256: 8C2D82D185005582145E579EBECF4C830F20A0155650FD95145B31E4BDE986FB
+TR Yama winmm.dll SHA-256: 182B3A51EC30B9127F3236C66914A1E6C175BD40635B317DF0CF1630EDE9EB6C
